@@ -4,7 +4,7 @@
 
 ## Стек
 
-- Laravel 11
+- Laravel 13
 - MySQL 8.0 (через Docker)
 - Laravel Breeze — авторизация админ-панели
 - Laravel Sanctum — Bearer-токен авторизация для API
